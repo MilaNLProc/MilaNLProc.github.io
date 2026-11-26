@@ -65,6 +65,12 @@
     <loc>https://milanlproc.github.io/open_positions/postdoc_tef/</loc>
     <lastmod>2026-11-10T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://milanlproc.github.io/publication_types/2/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/authors/agnese-daffara/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://milanlproc.github.io/authors/arianna-muti/</loc>
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
@@ -72,6 +78,9 @@
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/explanations/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/tags/frames/</loc>
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/authors/ivana-crescenzi/</loc>
@@ -86,13 +95,34 @@
     <loc>https://milanlproc.github.io/tags/misogyny/</loc>
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://milanlproc.github.io/tags/perspectives/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://milanlproc.github.io/tags/rag/</loc>
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/publication/2026-raging-against-misogyny/</loc>
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://milanlproc.github.io/authors/sebastian-pado/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/tags/stances/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/publication/2026-structuring-space-perspectives/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/authors/tanise-ceron/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/tags/text-classification/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://milanlproc.github.io/authors/tommaso-caselli/</loc>
+    <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://milanlproc.github.io/tags/viewpoints/</loc>
     <lastmod>2026-11-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/nlp/</loc>
@@ -111,9 +141,6 @@
     <lastmod>2026-10-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/political-bias/</loc>
-    <lastmod>2026-10-10T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://milanlproc.github.io/authors/tanise-ceron/</loc>
     <lastmod>2026-10-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/training-data/</loc>
@@ -159,9 +186,6 @@
     <lastmod>2026-10-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/safety/</loc>
-    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://milanlproc.github.io/authors/sebastian-pado/</loc>
     <lastmod>2026-10-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/socially-aware-nlp/</loc>
@@ -301,9 +325,6 @@
   </url><url>
     <loc>https://milanlproc.github.io/authors/tiancheng-hu/</loc>
     <lastmod>2026-04-23T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://milanlproc.github.io/publication_types/2/</loc>
-    <lastmod>2026-04-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/ai-ethics/</loc>
     <lastmod>2026-04-10T00:00:00+00:00</lastmod>
@@ -557,9 +578,6 @@
     <loc>https://milanlproc.github.io/publication/2025-social-dynamics/</loc>
     <lastmod>2025-11-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://milanlproc.github.io/authors/agnese-daffara/</loc>
-    <lastmod>2025-11-11T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://milanlproc.github.io/publication/2025-media-frames-generalization/</loc>
     <lastmod>2025-11-11T00:00:00+00:00</lastmod>
   </url><url>
@@ -741,9 +759,6 @@
     <lastmod>2025-09-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/authors/mennatallah-el-assady/</loc>
-    <lastmod>2025-09-12T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://milanlproc.github.io/tags/text-classification/</loc>
     <lastmod>2025-09-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://milanlproc.github.io/tags/values-and-culture/</loc>

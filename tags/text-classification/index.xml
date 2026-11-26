@@ -5,12 +5,20 @@
     <link>https://milanlproc.github.io/tags/text-classification/</link>
       <atom:link href="https://milanlproc.github.io/tags/text-classification/index.xml" rel="self" type="application/rss+xml" />
     <description>text classification</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Fri, 12 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>text classification</title>
       <link>https://milanlproc.github.io/tags/text-classification/</link>
     </image>
+    
+    <item>
+      <title>Structuring the Space of Perspectives</title>
+      <link>https://milanlproc.github.io/publication/2026-structuring-space-perspectives/</link>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://milanlproc.github.io/publication/2026-structuring-space-perspectives/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Co-DETECT: Collaborative Discovery of Edge Cases in Text Classification?</title>

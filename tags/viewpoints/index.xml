@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>viewpoints | MilaNLP Lab @ Bocconi University</title>
+    <link>https://milanlproc.github.io/tags/viewpoints/</link>
+      <atom:link href="https://milanlproc.github.io/tags/viewpoints/index.xml" rel="self" type="application/rss+xml" />
+    <description>viewpoints</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>viewpoints</title>
+      <link>https://milanlproc.github.io/tags/viewpoints/</link>
+    </image>
+    
+    <item>
+      <title>Structuring the Space of Perspectives</title>
+      <link>https://milanlproc.github.io/publication/2026-structuring-space-perspectives/</link>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://milanlproc.github.io/publication/2026-structuring-space-perspectives/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
