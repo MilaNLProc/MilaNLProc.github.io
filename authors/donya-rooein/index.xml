@@ -5,12 +5,20 @@
     <link>https://milanlproc.github.io/authors/donya-rooein/</link>
       <atom:link href="https://milanlproc.github.io/authors/donya-rooein/index.xml" rel="self" type="application/rss+xml" />
     <description>Donya Rooein</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Tue, 15 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Wed, 28 Oct 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>Donya Rooein</title>
       <link>https://milanlproc.github.io/authors/donya-rooein/</link>
     </image>
+    
+    <item>
+      <title>SEAL: SocioEconomic Alignment in LLMs</title>
+      <link>https://milanlproc.github.io/publication/2026-seal/index-8/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://milanlproc.github.io/publication/2026-seal/index-8/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>The Role of Implicit and Explicit Demographic Signals in Large Language Model-based Student Assessment</title>
