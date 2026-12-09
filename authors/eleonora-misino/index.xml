@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Eleonora Misino | MilaNLP Lab @ Bocconi University</title>
+    <link>https://milanlproc.github.io/authors/eleonora-misino/</link>
+      <atom:link href="https://milanlproc.github.io/authors/eleonora-misino/index.xml" rel="self" type="application/rss+xml" />
+    <description>Eleonora Misino</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Eleonora Misino</title>
+      <link>https://milanlproc.github.io/authors/eleonora-misino/</link>
+    </image>
+    
+    <item>
+      <title>Let Guidelines Guide You: A Prescriptive Guideline-Centered Data Annotation Methodology</title>
+      <link>https://milanlproc.github.io/publication/2026-gcam/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://milanlproc.github.io/publication/2026-gcam/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

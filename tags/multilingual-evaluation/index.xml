@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Multilingual Evaluation | MilaNLP Lab @ Bocconi University</title>
+    <link>https://milanlproc.github.io/tags/multilingual-evaluation/</link>
+      <atom:link href="https://milanlproc.github.io/tags/multilingual-evaluation/index.xml" rel="self" type="application/rss+xml" />
+    <description>Multilingual Evaluation</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Wed, 13 May 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Multilingual Evaluation</title>
+      <link>https://milanlproc.github.io/tags/multilingual-evaluation/</link>
+    </image>
+    
+    <item>
+      <title>FIBER: A Multilingual Evaluation Resource for Factual Inference Bias</title>
+      <link>https://milanlproc.github.io/publication/2026-fiber/</link>
+      <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://milanlproc.github.io/publication/2026-fiber/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

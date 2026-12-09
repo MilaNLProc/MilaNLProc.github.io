@@ -5,12 +5,20 @@
     <link>https://milanlproc.github.io/tags/large-language-models/</link>
       <atom:link href="https://milanlproc.github.io/tags/large-language-models/index.xml" rel="self" type="application/rss+xml" />
     <description>large language models</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Wed, 28 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© MilaNLP, 2026</copyright><lastBuildDate>Thu, 29 Oct 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>large language models</title>
       <link>https://milanlproc.github.io/tags/large-language-models/</link>
     </image>
+    
+    <item>
+      <title>You Never Can Tell: A Survey of Preferences on LLM-Generated Counterspeech in an Austrian Context</title>
+      <link>https://milanlproc.github.io/publication/2026-you-never-can-tell/</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://milanlproc.github.io/publication/2026-you-never-can-tell/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>SEAL: SocioEconomic Alignment in LLMs</title>
